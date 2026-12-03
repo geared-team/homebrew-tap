@@ -1,28 +1,28 @@
 class GearedCli < Formula
   desc "Sends Claude Code and Codex hook events to a Geared server"
   homepage "https://geared.team"
-  version "0.1.0"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/geared-team/geared-cli/releases/download/v#{version}/geared-aarch64-apple-darwin.tar.gz"
-      sha256 "89126bae26af88a0a1fd0fd2919195475293487fbd4aa9fc9f0f5d71ae4b1dc7"
+      sha256 "b3c225fcb31e5cd91ca1fcee41e3879bc6e6422afec5e194fe139fc397e10c2e"
     end
     on_intel do
       url "https://github.com/geared-team/geared-cli/releases/download/v#{version}/geared-x86_64-apple-darwin.tar.gz"
-      sha256 "5d8e4d21027c51102011aa6ea6f2ba26c8ca145f3ccc8825166e09e4f4d3e89f"
+      sha256 "75a644f6b46431e41e256900f4951ac33be9cb5896bbde8239483fa28b799395"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/geared-team/geared-cli/releases/download/v#{version}/geared-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "18cfb36e687c5ec3774166c08db619cf6c88b1e49fb061890fed17a804950d34"
+      sha256 "4c37920ec8bae41b3d7bdd47b4f8ca9656fa0a66227bb9178fb3ca99a4c9cd30"
     end
     on_intel do
       url "https://github.com/geared-team/geared-cli/releases/download/v#{version}/geared-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ed6295acc8b412aac075051fbb9fb56ad5a178e1d5af7ebc3d32069cb599b7b9"
+      sha256 "51054e929c00c8250748b01106c048a78f73aed66f9ce20c7bc7635de6fda1df"
     end
   end
 
