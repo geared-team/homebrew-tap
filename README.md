@@ -8,4 +8,4 @@ This tap holds one formula, `Formula/geared-cli.rb`. It installs `geared`, the c
 
 After the install, run `geared install --server <your Geared URL> --token <token>` and restart Claude Code. Run `brew upgrade geared-cli` to get a new version.
 
-The release workflow of [geared-team/geared-cli](https://github.com/geared-team/geared-cli) writes the formula. Do not change it by hand.
+The tap checks for a new CLI release every 30 minutes. It verifies the signed checksums and all four archives before it updates the formula.
